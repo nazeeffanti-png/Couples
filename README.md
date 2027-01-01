@@ -52,7 +52,7 @@ npm run preview
 
 ## Android APK
 
-The project is wrapped with Capacitor. With Android SDK platform 37, build tools 37.0.0, and Java 21 installed:
+The project is wrapped with Capacitor. With Android SDK platform 36, build tools 36.0.0, and Java 21 installed:
 
 ```sh
 npm run android:apk
