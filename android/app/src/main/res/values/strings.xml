@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Fanti &amp; Vick</string>
+    <string name="title_activity_main">Fanti &amp; Vick</string>
+    <string name="package_name">com.nazeeffanti.couples</string>
+    <string name="custom_url_scheme">com.nazeeffanti.couples</string>
+</resources>

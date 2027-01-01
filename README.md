@@ -15,7 +15,7 @@ Calls use WebRTC peer-to-peer media. Call records are stored, but call audio/vid
 
 ## Run locally
 
-Requirements: Node.js 20.19+ or 22.12+.
+Requirements: Node.js 24+.
 
 ```sh
 npm install
@@ -49,6 +49,16 @@ Use temporary/rotatable TURN credentials from your provider; values embedded in 
 npm run build
 npm run preview
 ```
+
+## Android APK
+
+The project is wrapped with Capacitor. With Android SDK platform 37, build tools 37.0.0, and Java 21 installed:
+
+```sh
+npm run android:apk
+```
+
+The installable debug APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`. To publish an APK, push the project to GitHub and run **Actions → Build Android APK**, entering a release tag such as `v0.1.1`. The workflow builds a debug-signed APK and attaches it to that GitHub Release. Configure repository Actions secrets named `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` before building if you want shared accounts enabled in that APK. Optional `VITE_TURN_URL`, `VITE_TURN_USERNAME`, and `VITE_TURN_CREDENTIAL` secrets enable TURN for calls.
 
 ## Privacy and current scope
 
